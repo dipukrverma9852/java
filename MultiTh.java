@@ -1,0 +1,34 @@
+class Process1 implements Runnable
+{
+public void run()
+{
+int i;
+for(i=1;i<=10;i++)
+{
+System.out.println("process1 "+i);
+}
+}
+}
+class Process2 implements Runnable 
+{
+public void run()
+{
+int i;
+for(i=1;i<=10;i++)
+{
+System.out.println("process2 "+i);
+}
+}
+}
+class MultiTh
+{
+public static void main(String []args)
+{
+Process1 p1=new Process1();
+Process2 p2=new Process2();
+Thread t1=new Thread();
+Thread t2=new Thread();
+t1.start();
+t2.start();
+}
+}
